@@ -1,0 +1,8 @@
+.friendListWrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+  background-color: #f9f9f9;
+}

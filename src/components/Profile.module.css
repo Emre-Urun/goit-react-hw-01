@@ -1,0 +1,64 @@
+.container {
+  width: 420px;
+  background-color: #ffffff;
+  border: 1px solid #cfcfcf;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 20px auto;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.userAvatar {
+  padding: 50px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.avatarimg {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  margin-bottom: 25px;
+}
+.avatarName {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 12px;
+}
+.avatarTagLoc {
+  font-size: 17px;
+  color: #7a7a7a;
+  margin: 6px 0;
+}
+.statsList {
+  display: flex;
+  background-color: #f3f3f3;
+  border-top: 1px solid #cfcfcf;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.statsListİtem {
+  flex: 1;
+  padding: 22px 0;
+  border-right: 1px solid #cfcfcf;
+}
+.statsListİtem:last-child {
+  border-right: none;
+}
+.statsİtemContent {
+  display: block;
+}
+.statsİtemContent:first-child {
+  font-size: 16px;
+  color: #333333;
+}
+.statsİtemContent:last-child {
+  font-weight: 700;
+  font-size: 20px;
+  color: #000000;
+  margin-top: 6px;
+}
