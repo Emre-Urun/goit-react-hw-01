@@ -1,16 +1,107 @@
-# React + Vite
+# 🧩 React Profil Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, React kullanılarak oluşturulmuş bir **kullanıcı profili, arkadaş listesi ve işlem geçmişi** uygulamasıdır.  
+Uygulama, verileri JSON dosyalarından alarak bileşen yapısı üzerinden dinamik biçimde ekrana yansıtır.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Canlı Demo
 
-## React Compiler
+🔗 **Vercel Uygulaması:** [https://goit-react-hw-01-eight-flame-47.vercel.app/](https://goit-react-hw-01-eight-flame-47.vercel.app/)  
+📦 **GitHub Deposu:** [https://github.com/Emre-Urun/goit-react-hw-01](https://github.com/Emre-Urun/goit-react-hw-01)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧱 Kullanılan Teknolojiler
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ **React** – Bileşen tabanlı kullanıcı arayüzü oluşturmak için  
+- 🧩 **JSX** – Dinamik içeriklerin kolayca render edilmesi için  
+- 🎨 **CSS Modules** – Her bileşene özel, izole edilmiş stiller oluşturmak için  
+- 📄 **JSON** – Statik veri kaynağı olarak kullanılmıştır  
+
+---
+
+## 📂 Proje Yapısı
+
+src/
+├── App.jsx
+├── Profile.jsx
+├── FriendList.jsx
+├── TransactionHistory.jsx
+├── Profile.module.css
+├── FriendList.module.css
+├── TransactionHistory.module.css
+├── App.css
+├── userData.json
+├── friend.json
+└── transactions.json
+
+---
+
+## ⚙️ Bileşenler
+
+### 🧍‍♂️ Profile.jsx
+Kullanıcının temel profil bilgilerini ve istatistiklerini gösterir.
+
+**Props:**
+| Prop | Açıklama |
+|------|-----------|
+| `name` | Kullanıcının adı |
+| `tag` | Kullanıcı etiketi (@etiket) |
+| `location` | Kullanıcının konumu |
+| `image` | Profil fotoğrafı |
+| `stats` | Takipçi, görüntülenme ve beğeni istatistikleri |
+
+---
+
+### 👥 FriendList.jsx
+Arkadaş listesini çevrim içi/dışı durumu ile birlikte gösterir.
+
+**Props:**
+| Prop | Açıklama |
+|------|-----------|
+| `avatar` | Arkadaşın profil fotoğrafı |
+| `name` | Arkadaşın adı |
+| `status` | Çevrim içi (`true`) veya çevrim dışı (`false`) bilgisi |
+
+---
+
+### 💳 TransactionHistory.jsx
+Kullanıcının işlem geçmişini tablo halinde listeler.
+
+**Props:**
+| Prop | Açıklama |
+|------|-----------|
+| `items` | İşlem geçmişi (id, type, amount, currency alanlarını içerir) |
+
+---
+
+## 🧩 App.jsx
+Tüm bileşenleri bir araya getiren ana bileşendir.  
+JSON dosyalarından alınan verileri uygun bileşenlere `props` olarak iletir.
+
+---
+
+## 🖥️ Kurulum ve Çalıştırma
+
+1. Projeyi klonlayın:
+   ```bash
+   git clone https://github.com/Emre-Urun/goit-react-hw-01
+   
+2. Klasöre girin:
+   cd goit-react-hw-01
+
+3. Bağımlılıkları yükleyin:
+   npm install
+
+4. Geliştirme sunucusunu başlatın:
+   npm run dev
+
+5. Tarayıcınızda şu adrese gidin:
+   http://localhost:5173
+
+
+## 📜 Lisans
+
+Bu proje eğitim amaçlı hazırlanmıştır.
+© 2025 - Emre Ürün
