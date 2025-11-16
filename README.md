@@ -89,15 +89,19 @@ JSON dosyalarından alınan verileri uygun bileşenlere `props` olarak iletir.
    git clone https://github.com/Emre-Urun/goit-react-hw-01
    
 2. Klasöre girin:
+   ```bash
    cd goit-react-hw-01
 
-3. Bağımlılıkları yükleyin:
+4. Bağımlılıkları yükleyin:
+   ```bash
    npm install
 
-4. Geliştirme sunucusunu başlatın:
+6. Geliştirme sunucusunu başlatın:
+   ```bash
    npm run dev
 
-5. Tarayıcınızda şu adrese gidin:
+8. Tarayıcınızda şu adrese gidin:
+   ```bash
    http://localhost:5173
 
 
